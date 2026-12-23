@@ -5,8 +5,8 @@
 - **公開URL**: https://aki-exm.github.io/
 
 ## 掲載アプリ
-1. **打設量計算支援アプリ**: https://aki-exm.github.io/Concrete-Pouring-Calculator/
-2. **日報記録アプリ**: https://aki-exm.github.io/daily-genba/
+1. **日報記録アプリ**: https://aki-exm.github.io/daily-genba/
+2. **打設量計算支援アプリ**: https://aki-exm.github.io/Concrete-Pouring-Calculator/
 3. **階段墨出しサポート**: https://aki-exm.github.io/stair-layout/
 4. **溜桝・雨水桝 5面図作図**: https://aki-exm.github.io/tamemasu-cad/
 
