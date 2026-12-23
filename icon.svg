@@ -10,8 +10,8 @@
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect x="96" y="96" width="140" height="140" rx="28" fill="#f8fafc"/>
-  <rect x="276" y="96" width="140" height="140" rx="28" fill="url(#accent)"/>
-  <rect x="96" y="276" width="140" height="140" rx="28" fill="#cbd5e1"/>
-  <rect x="276" y="276" width="140" height="140" rx="28" fill="#f8fafc"/>
+  <rect x="124" y="124" width="120" height="120" rx="24" fill="#f8fafc"/>
+  <rect x="268" y="124" width="120" height="120" rx="24" fill="url(#accent)"/>
+  <rect x="124" y="268" width="120" height="120" rx="24" fill="#cbd5e1"/>
+  <rect x="268" y="268" width="120" height="120" rx="24" fill="#f8fafc"/>
 </svg>

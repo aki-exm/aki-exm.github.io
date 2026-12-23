@@ -40,7 +40,8 @@ body {
   width: 100%;
   max-width: 600px;
   margin: 0 auto;
-  padding-inline: max(16px, env(safe-area-inset-left));
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
 }
 
 /* Header */

@@ -9,6 +9,15 @@
 
   let deferredPrompt = null;
   const installBtn = document.getElementById("install-btn");
+  const pwaTip = document.getElementById("pwa-tip");
+
+  const isInstalledMode =
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(display-mode: minimal-ui), (display-mode: standalone)").matches;
+
+  if (isInstalledMode && pwaTip) {
+    pwaTip.hidden = true;
+  }
 
   window.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault();
@@ -35,6 +44,9 @@
     deferredPrompt = null;
     if (installBtn) {
       installBtn.hidden = true;
+    }
+    if (pwaTip) {
+      pwaTip.hidden = true;
     }
   });
 })();

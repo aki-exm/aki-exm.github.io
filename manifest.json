@@ -4,7 +4,7 @@
   "description": "土木・外構現場向けの業務Webアプリ一覧ポータル",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "minimal-ui",
   "orientation": "portrait",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
