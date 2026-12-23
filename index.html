@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>現場ツール一覧 | aki-exm</title>
+  <meta name="description" content="土木・外構現場向けの業務Webアプリ一覧ポータル（打設量計算・日報記録・階段墨出し）">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="現場ツール">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+        </div>
+        <div>
+          <h1 class="site-title">現場ツール一覧</h1>
+          <p class="site-subtitle">aki-exm 業務アプリポータル</p>
+        </div>
+      </div>
+      <button type="button" id="install-btn" class="install-btn" hidden>
+        ホームに追加
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section aria-label="アプリ一覧">
+      <div class="section-head">
+        <h2 class="section-title">利用するアプリを選択</h2>
+        <span class="app-count">全3件</span>
+      </div>
+
+      <ul class="app-list">
+        <li>
+          <a class="app-card" href="./Concrete-Pouring-Calculator/">
+            <div class="app-icon app-icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16"></path>
+                <path d="M3 21h18"></path>
+                <path d="M9 21v-5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5"></path>
+                <path d="M9 7h1"></path>
+                <path d="M14 7h1"></path>
+                <path d="M9 11h1"></path>
+                <path d="M14 11h1"></path>
+              </svg>
+            </div>
+            <div class="app-body">
+              <div class="app-name-row">
+                <h3 class="app-name">打設量計算支援アプリ</h3>
+              </div>
+              <p class="app-desc">竪壁・底板のコンクリート打設量を即算。座標CSV解析・擁壁DBに対応。</p>
+              <div class="app-tags">
+                <span class="tag">打設量計算</span>
+                <span class="tag">座標CSV</span>
+                <span class="tag">擁壁DB</span>
+              </div>
+            </div>
+            <span class="app-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+        </li>
+
+        <li>
+          <a class="app-card" href="./daily-genba/">
+            <div class="app-icon app-icon--emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="17" rx="2"></rect>
+                <path d="M8 2v4"></path>
+                <path d="M16 2v4"></path>
+                <path d="M4 10h16"></path>
+                <path d="M8 14h4"></path>
+                <path d="M8 18h8"></path>
+              </svg>
+            </div>
+            <div class="app-body">
+              <div class="app-name-row">
+                <h3 class="app-name">日報記録アプリ</h3>
+              </div>
+              <p class="app-desc">毎日の現場日報をスマホで素早く記録。月別一覧表示・CSV出力に対応。</p>
+              <div class="app-tags">
+                <span class="tag">現場日報</span>
+                <span class="tag">月別一覧</span>
+                <span class="tag">CSV出力</span>
+              </div>
+            </div>
+            <span class="app-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+        </li>
+
+        <li>
+          <a class="app-card" href="./stair-layout/">
+            <div class="app-icon app-icon--indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20h16"></path>
+                <path d="M4 20v-4h4v-4h4V8h4V4h4v16"></path>
+              </svg>
+            </div>
+            <div class="app-body">
+              <div class="app-name-row">
+                <h3 class="app-name">階段墨出しサポート</h3>
+              </div>
+              <p class="app-desc">蹴上がり・踏み面から斜長累計を自動計算。割振試算・LINE共有に対応。</p>
+              <div class="app-tags">
+                <span class="tag">斜長累計</span>
+                <span class="tag">割振試算</span>
+                <span class="tag">LINE共有</span>
+              </div>
+            </div>
+            <span class="app-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="pwa-tip" aria-label="ホーム画面への追加案内">
+      <p>
+        <strong>ヒント：</strong>ブラウザのメニューから「ホーム画面に追加」すると、アプリのようにワンタップで各ツールを開けます。
+      </p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>aki-exm</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
