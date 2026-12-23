@@ -216,6 +216,11 @@ body {
   color: #4338ca;
 }
 
+.app-icon--teal {
+  background-color: #f0fdfa;
+  color: #0f766e;
+}
+
 .app-body {
   flex: 1;
   min-width: 0;
