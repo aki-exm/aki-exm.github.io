@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "aki-exm-portal-";
-const CACHE_NAME = "aki-exm-portal-v4";
+const CACHE_NAME = "aki-exm-portal-v5";
 const NETWORK_TIMEOUT_MS = 3000;
 
 const PORTAL_ASSETS = [
