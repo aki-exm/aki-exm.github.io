@@ -221,6 +221,11 @@ body {
   color: #0f766e;
 }
 
+.app-icon--amber {
+  background-color: #fffbeb;
+  color: #b45309;
+}
+
 .app-body {
   flex: 1;
   min-width: 0;
