@@ -107,8 +107,8 @@ function createSwHarness(swFilePath, { initialCaches = {}, fetchImpl } = {}) {
 test("① ポータルSWは自アプリの旧キャッシュのみ削除し、配下アプリのキャッシュを残す", async () => {
   const harness = createSwHarness(path.join(PORTAL_DIR, "sw.js"), {
     initialCaches: {
-      "aki-exm-portal-v4": {},
       "aki-exm-portal-v5": {},
+      "aki-exm-portal-v6": {},
       "pour-calc-v5.5.3": {},
       "stair-layout-v1.9.1": {},
     },
@@ -116,8 +116,8 @@ test("① ポータルSWは自アプリの旧キャッシュのみ削除し、�
 
   await harness.dispatchActivate();
 
-  assert.equal(harness.store.has("aki-exm-portal-v4"), false);
-  assert.equal(harness.store.has("aki-exm-portal-v5"), true);
+  assert.equal(harness.store.has("aki-exm-portal-v5"), false);
+  assert.equal(harness.store.has("aki-exm-portal-v6"), true);
   assert.equal(harness.store.has("pour-calc-v5.5.3"), true);
   assert.equal(harness.store.has("stair-layout-v1.9.1"), true);
 });
@@ -166,7 +166,7 @@ test("② オフライン時にクエリ付きURL（/?source=pwa）でもindex.h
 
   const harness = createSwHarness(path.join(PORTAL_DIR, "sw.js"), {
     initialCaches: {
-      "aki-exm-portal-v5": {
+      "aki-exm-portal-v6": {
         "https://aki-exm.github.io/index.html": cachedHtml,
       },
     },
@@ -203,7 +203,7 @@ test("② 弱電波でfetchが応答しない場合、タイムアウトで打�
     let aborted = false;
     const harness = createSwHarness(tmpSw, {
       initialCaches: {
-        "aki-exm-portal-v5": {
+        "aki-exm-portal-v6": {
           "https://aki-exm.github.io/": cachedHtml,
         },
       },
@@ -240,6 +240,7 @@ test("② 配下アプリへのアクセスはポータルSWが横取りしな�
     "https://aki-exm.github.io/stair-layout/",
     "https://aki-exm.github.io/tamemasu-cad/",
     "https://aki-exm.github.io/AutoLISP/",
+    "https://aki-exm.github.io/genba-todo/",
   ]) {
     const { responded } = await harness.dispatchFetch({
       method: "GET",

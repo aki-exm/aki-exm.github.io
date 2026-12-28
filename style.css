@@ -226,6 +226,11 @@ body {
   color: #b45309;
 }
 
+.app-icon--rose {
+  background-color: #fff1f2;
+  color: #be123c;
+}
+
 .app-body {
   flex: 1;
   min-width: 0;
